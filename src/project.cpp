@@ -43,11 +43,12 @@ int main(){
 
     std::vector<double> accs = acceleration(poss, posj, massj); //km/s^2
 
-    int n = 2*std::pow(10, 6);  // askeleiden määrä
+    int n = 8*std::pow(10, 6);  // askeleiden määrä
 
-    double dt = 240;  // sekuntia
+    double dt = 60;  // sekuntia
     teksti << poss[0] << "\t" << poss[1] << "\t" << posj[0] << "\t" << posj[1];
     for (int i = 0; i < n; i++){
+
         posj = position(posj, velj, accj, dt);
         poss = position(poss, vels, accs, dt);
         
