@@ -64,7 +64,7 @@ int main(){
 
     double dt = 5000;          // timestep length
 
-    int q = 10000;               // how often data gets added to the file
+    int q = 100;               // how often data gets added to the file
 
     // n = 11.862*365*24*3600/dt; // uncomment to run the simulation for leght of one Jupiter year
 

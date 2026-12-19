@@ -1,0 +1,31 @@
+When running the program check that the "planet_data.txt" formatting is correct.
+The format should be following:
+
+n  <-- number of objects
+Mass_1 / x_1 y_1 z_1 / v_x1 v_y1 v_z1
+Mass_2 / x_2 y_2 z_2 / v_x2 v_y2 v_z2
+. . .
+  .
+. . .
+Mass_n / x_n y_n z_n / v_xn v_yn v_zn
+
+Masses should be in kilograms, positional coordinates should be in kilometers and velocities in km/s.
+Scientific notation is OK!
+
+See "full_solar_system_data.txt" for examples. There is every celestial bodies data starting from their aphelion.
+The program creates the file orbit_coords.xyz so it can be deleted. It is there just as for example output.
+
+The program should output into the .xyz with the following format:
+
+N <-- number of bodies
+0 <-- frame number
+1 x_1 y_1 z_1
+2 x_2 y_2 z_2
+. . .
+  .
+. . .
+N x_n y_n z_n
+N <-- New frame
+1
+1 x_1 y_1 z_1
+. . . 

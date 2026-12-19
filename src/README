@@ -1,0 +1,2 @@
+Compiling this code does not recuire anything else, than GCC version 16.2.
+If you are using this version compiling should work (e.g. I would compile with: g++ -std=c++26 project.cpp). 
