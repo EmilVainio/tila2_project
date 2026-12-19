@@ -5,7 +5,7 @@ n  <-- number of objects
 Mass_1 / x_1 y_1 z_1 / v_x1 v_y1 v_z1
 Mass_2 / x_2 y_2 z_2 / v_x2 v_y2 v_z2
 . . .
-  .
+ . .
 . . .
 Mass_n / x_n y_n z_n / v_xn v_yn v_zn
 
@@ -22,10 +22,11 @@ N <-- number of bodies
 1 x_1 y_1 z_1
 2 x_2 y_2 z_2
 . . .
-  .
+ . .
 . . .
 N x_n y_n z_n
 N <-- New frame
 1
 1 x_1 y_1 z_1
+2 x_2 y_2 z_2
 . . . 
